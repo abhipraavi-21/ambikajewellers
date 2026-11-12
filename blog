@@ -1,0 +1,2395 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Ambika Jewellers</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" type="image/x-icon" href="images/gallery/favicon.png">
+    <!-- Place favicon.png in the root directory -->
+
+    <!-- All css files are included here. -->
+    <!-- Bootstrap fremwork main css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- This core.css file contents all plugings css file. -->
+    <link rel="stylesheet" href="css/core.css">
+    <!-- Theme shortcodes/elements style -->
+    <link rel="stylesheet" href="css/shortcode/shortcodes.css">
+    <!-- Theme main style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Responsive css -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- User style -->
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/color/skin-default.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"   />
+    <!-- Modernizr JS -->
+    <script src="js/vendor/modernizr-3.11.2.min.js"></script>
+</head>
+
+
+<body>
+    <a href="https://api.whatsapp.com/send?phone=+9697988998&amp;text=Hello, I am interested To Buy Jewelleries From Your Shop."
+        class="float" target="_blank">
+        <!-- <i class="fa- fa-whatsapp my-float"></i> -->
+        <i class="fa-brands fa-whatsapp" style="color: #fafafa;"></i>
+    </a>
+
+    <!-- Body main wrapper start -->
+    <div class="wrapper blog">
+
+        <!-- Start of header area -->
+        <header class="header-area header-wrapper">
+            <div class="header-top-bar black-bg clearfix">
+                <div class="container">
+                    <marquee behavior="" direction=""
+                        style="font-style: italic;color: goldenrod;font-weight: 700;font-size: 20px;"><b>सुवर्ण
+                            सौंदर्याचे शिल्पकार
+                            Since 1998</b>
+                    </marquee>
+                </div>
+            </div>
+            <div id="sticky-header" class="header-middle-area" style="background-color: #4f0250;">
+                <div class="container">
+                    <div class="full-width-mega-dropdown">
+                        <div class="row">
+                            <div class="col-md-2">
+                                <div class="logo ptb-20"><a href="">
+                                        <img src="images/gallery/logo-2.png" alt="main logo" width="150px"
+                                            height="90px"></a>
+                                </div>
+                            </div>
+                            <div class="col-lg-7 col-md-10 d-none d-md-block">
+                                <nav id="primary-menu">
+                                    <ul class="main-menu" style="margin-top: 15px;">
+                                        <li><a href="/" class="active" style="color: #fafafa;">HOME</a></li>
+
+                                        <li><a href="about-us" style="color: #fafafa;">ABOUT</a></li>
+                                        <li><a href="" style="color: #fafafa;">PRODUCT</a>
+                                            <ul class="dropdown">
+                                                <li><a href="gold">GOLD</a></li>
+                                                <li><a href="silver">SILVER</a></li>
+                                                <li><a href="diamond">DIAMOND</a></li>
+
+                                            </ul>
+                                        </li>
+
+
+                                        <li><a href="blog" style="color: #fafafa;">BLOG</a></li>
+                                        <li><a href="contact-us" style="color: #fafafa;">CONTACT</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="search-box global-table">
+                                    <div class="global-row">
+                                        <div class="global-cell">
+                                            <form action="#">
+                                                <div class="social-icon socile-icon-style-2">
+                                                    <ul style="margin-top: 15px;">
+                                                        <li><a href="https://www.facebook.com/abkambikajewellers?mibextid=ZbWKwL"
+                                                                target="_blank" title="facebook"><i
+                                                                    class="fab fa-facebook"
+                                                                    style="color: #fafafa;"></i></a> </li>
+
+                                                        <li> <a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                                                target="_blank" title="instagram"><i
+                                                                    class="fab fa-instagram"
+                                                                    style=" color: #fafafa;"></i></a></li>
+                                                        <li><a href=" https://whatsapp.com/channel/0029VaCsZxc3rZZbqDK7xg36 "
+                                                                target="_blank" title="whatsapp"><i
+                                                                    class="fab fa-whatsapp"
+                                                                    style=" color: #fafafa;"></i></a> </li>
+                                                    </ul>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- mobile-menu-area start -->
+                            <div class="mobile-menu-area">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <nav id="dropdown">
+                                                <ul>
+                                                    <li><a href="/" class="active">HOME</a></li>
+
+                                                    <li><a href="about-us">ABOUT</a></li>
+
+                                                    <li><a href="">PRODUCT</a>
+                                                        <ul>
+                                                            <li><a href="gold">GOLD</a></li>
+                                                            <li><a href="silver">SILVER</a></li>
+                                                            <li><a href="diamond">DIAMOND</a>
+                                                            </li>
+
+                                                        </ul>
+                                                    </li>
+
+                                                    <li><a href="blog">BLOG</a></li>
+                                                    <li><a href="contact-us">CONTACT</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--mobile menu area end-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- End of header area -->
+
+        <!--breadcumb area start -->
+        <div class="breadcumb-area breadcumb-2 overlay pos-rltv">
+            <div class="bread-main">
+                <div class="bred-hading text-center">
+                    <h5>Blog Details</h5>
+                </div>
+                <ol class="breadcrumb">
+                    <li class="home"><a title="Go to Home Page" href="/">Home</a></li>
+                    <li class="active">Blog</li>
+                </ol>
+            </div>
+        </div>
+        <!--breadcumb area end -->
+
+        <!--blog main area are start-->
+        <div class="shop-main-area pt-70 pb-40">
+            <div class="container">
+                <div class="row">
+                    <!--main-shop-product start-->
+                    <div class="col-lg-12 col-md-12 order-lg-2 order-md-2 order-1">
+
+                        <div class="row">
+                         <div class="row">
+                                
+                               
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Gold-&-Grace-Traditional-Jewellery-Ideas-for-Guru-Purnima-&-Shravan-Month.html"><img
+                                                    src="images/blog/blog-78.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Gold-&-Grace-Traditional-Jewellery-Ideas-for-Guru-Purnima-&-Shravan-Month.html">Gold & Grace: Traditional Jewellery Ideas for Guru Purnima & Shravan Month.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> The sacred months of Guru Purnima and Shravan are a time of spiritual devotion, cultural celebration, and graceful attire.
+                                                    </p>
+                                                </div> <a
+                                                    href="Gold-&-Grace-Traditional-Jewellery-Ideas-for-Guru-Purnima-&-Shravan-Month.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Maharashtrian-Jewellery-Everything-You-Need-to-Know-About-Thushi-Nath-&-More.html"><img
+                                                    src="images/blog/blog-77.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Maharashtrian-Jewellery-Everything-You-Need-to-Know-About-Thushi-Nath-&-More.html">Maharashtrian Jewellery Everything You Need to Know About Thushi, Nath & More.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> Maharashtrian jewellery is a celebration of culture, grace, and legacy. Passed down through generations, each piece carries a unique story.
+                                                    </p>
+                                                </div> <a
+                                                    href="Maharashtrian-Jewellery-Everything-You-Need-to-Know-About-Thushi-Nath-&-More.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Top-7-Must-Have-Jewellery-Pieces-for-the-2025-Wedding-Season.html"><img
+                                                    src="images/blog/blog-76.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Top-7-Must-Have-Jewellery-Pieces-for-the-2025-Wedding-Season.html">Top 7 Must-Have Jewellery Pieces for the 2025 Wedding Season.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> The 2025 wedding season is all about elegance, personalization, and a return to timeless traditions with a modern flair. Whether you’re a bride, bridesmaid.
+                                                    </p>
+                                                </div> <a
+                                                    href="Top-7-Must-Have-Jewellery-Pieces-for-the-2025-Wedding-Season.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Monsoon-Brides-How-to-Pick-the-Perfect-Jewellery-for-Rainy-Season-Weddings.html"><img
+                                                    src="images/blog/blog-75.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Monsoon-Brides-How-to-Pick-the-Perfect-Jewellery-for-Rainy-Season-Weddings.html">Monsoon Brides How to Pick the Perfect Jewellery for Rainy Season Weddings.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> The monsoon season brings romance, freshness, and a unique charm to weddings — but it also comes with challenges like humidity, unpredictable rain.
+                                                    </p>
+                                                </div> <a
+                                                    href="Monsoon-Brides-How-to-Pick-the-Perfect-Jewellery-for-Rainy-Season-Weddings.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        <div class="row">
+                        <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Vat-Purnima-2025-Symbolic-Jewellery-Gifts-That-Celebrate-Eternal-Love.html"><img
+                                                    src="images/blog/blog-74.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Vat-Purnima-2025-Symbolic-Jewellery-Gifts-That-Celebrate-Eternal-Love.html">Vat
+                                                        Purnima 2025 Symbolic Jewellery Gifts That Celebrate Eternal
+                                                        Love.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> In the sacred month of Jyeshtha, married women across Maharashtra and
+                                                parts of India come together to observe Vat Purnima,.......
+                                                    </p>
+                                                </div> <a
+                                                    href="Vat-Purnima-2025-Symbolic-Jewellery-Gifts-That-Celebrate-Eternal-Love.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Behind-the-Shine-How-ABK-Ambika-Jewellers-Crafts-Timeless-Gold-Pieces.html"><img
+                                                    src="images/blog/blog-73.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Behind-the-Shine-How-ABK-Ambika-Jewellers-Crafts-Timeless-Gold-Pieces.html">Behind the Shine How ABK Ambika Jewellers Crafts Timeless Gold Pieces.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> When you hold a finely crafted gold necklace, you're not just holding
+                                                metal — you're holding generations of craftsmanship,.......
+                                                    </p>
+                                                </div> <a
+                                                    href="Behind-the-Shine-How-ABK-Ambika-Jewellers-Crafts-Timeless-Gold-Pieces.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Top-Jewellery-Gifting-Ideas-for-Every-Occasion-From-Weddings-to-Birthdays.html"><img
+                                                    src="images/blog/blog-72.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Top-Jewellery-Gifting-Ideas-for-Every-Occasion-From-Weddings-to-Birthdays.html">Top Jewellery Gifting Ideas for Every Occasion:
+                                            From Weddings to Birthdays.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> Jewellery isn’t just a gift — it’s a memory, a statement of love, and a
+                                                lasting symbol of affection.......
+                                                    </p>
+                                                </div> <a
+                                                    href="Top-Jewellery-Gifting-Ideas-for-Every-Occasion-From-Weddings-to-Birthdays.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                           <div class="row">
+                           <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="How-to-Invest-in-Gold-Jewellery-Smartly-in-2025-A-Beginner-Guide.html"><img
+                                                    src="images/blog/blog-71.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="How-to-Invest-in-Gold-Jewellery-Smartly-in-2025-A-Beginner-Guide.html">How to Invest in Gold Jewellery Smartly in 2025: A Beginner’s Guide.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> Gold has always held a special place in Indian households — not just as a symbol of tradition, but also as a......
+                                                    </p>
+                                                </div> <a
+                                                    href="How-to-Invest-in-Gold-Jewellery-Smartly-in-2025-A-Beginner-Guide.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Jewellery-Trends-for-2025-The-Return-of-Vintage-Styles-and-Modern-Twists.html"><img
+                                                    src="images/blog/blog-70.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Jewellery-Trends-for-2025-The-Return-of-Vintage-Styles-and-Modern-Twists.html">Jewellery Trends for 2025: The Return of Vintage Styles and Modern Twists.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> The world of jewellery is ever-evolving, with new trends emerging each year.....
+                                                    </p>
+                                                </div> <a
+                                                    href="Jewellery-Trends-for-2025-The-Return-of-Vintage-Styles-and-Modern-Twists.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>  
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="How-to-Choose-the-Perfect-Necklace-for-Every-Neckline.html"><img
+                                                    src="images/blog/blog-68.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="How-to-Choose-the-Perfect-Necklace-for-Every-Neckline.html">How to Choose the Perfect Necklace for Every Neckline
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> A necklace is one of the most essential accessories in a jewellery
+                                                        collection....
+                                                    </p>
+                                                </div> <a
+                                                    href="How-to-Choose-the-Perfect-Necklace-for-Every-Neckline.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>  
+                            </div>
+                          <div class="row">
+                          <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Gold-vs-Diamond-Jewellery-Understanding-the-Value-and-Aesthetic-Differences.html"><img
+                                                    src="images/blog/blog-67.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Gold-vs-Diamond-Jewellery-Understanding-the-Value-and-Aesthetic-Differences.html">The
+                                                        Gold vs. Diamond Jewellery: Understanding the
+                                                        Value and Aesthetic Differences.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">When it comes to selecting jewellery,
+                                                        one of the most common debates revolves...
+                                                    </p>
+                                                </div> <a
+                                                    href="Gold-vs-Diamond-Jewellery-Understanding-the-Value-and-Aesthetic-Differences.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="The-Rise-of-Custom-Jewellery-Why-Personalization-is-the-Future-of-Bridal-Accessories.html"><img
+                                                    src="images/blog/blog-66.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Rise-of-Custom-Jewellery-Why-Personalization-is-the-Future-of-Bridal-Accessories.html">The
+                                                        Rise of Custom Jewellery: Why Personalization is the Future of
+                                                        Bridal Accessories
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> Custom bridal jewellery,Personalized
+                                                        wedding jewellery, Wedding jewellery trends, Bespoke bridal
+                                                        accessories...
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Rise-of-Custom-Jewellery-Why-Personalization-is-the-Future-of-Bridal-Accessories.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="The-Art-of-Temple-Jewelry-A-Timeless-Tradition.html"><img
+                                                    src="images/blog/blog-65.webp" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Art-of-Temple-Jewelry-A-Timeless-Tradition.html">The Art of Temple Jewelry: A Timeless Tradition.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;"> Jewellery holds a deep-rooted significance in Indian culture, with each
+                                                        piece often...
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Art-of-Temple-Jewelry-A-Timeless-Tradition.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>
+                        <div class="row">
+                         <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="How-to-Spot-Authentic-Gold-Jewellery-A-Buyer’s-Guide.html"><img
+                                                    src="images/blog/blog-64.png" alt="" loading="lazy"></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="How-to-Spot-Authentic-Gold-Jewellery-A-Buyer’s-Guide.html">How to Spot Authentic Gold Jewellery: A Buyer’s
+                                                        Guide 
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold has long been cherished for its beauty, rarity, and timeless
+                                                        appeal.
+                                                    </p>
+                                                </div> <a
+                                                    href="How-to-Spot-Authentic-Gold-Jewellery-A-Buyer’s-Guide.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                               <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Top-Bridal-Jewellery-Trends-for-2025-Every-Maharashtrian-Bride-Will-Love.html"><img
+                                                    src="images/blog/blog-63.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Top-Bridal-Jewellery-Trends-for-2025-Every-Maharashtrian-Bride-Will-Love.html">Top Bridal Jewellery Trends for 2025 Every Maharashtrian Bride Will Love
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">When it comes to a Maharashtrian wedding, jewellery is more than just a fashion statement—it's tradition
+                                                    </p>
+                                                </div> <a
+                                                    href="Top-Bridal-Jewellery-Trends-for-2025-Every-Maharashtrian-Bride-Will-Love.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Akshaya-Tritiya-2025-Why-Buying-Gold-on-This-Auspicious-Day-Brings-Prosperity.html"><img
+                                                    src="images/blog/blog-62.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Akshaya-Tritiya-2025-Why-Buying-Gold-on-This-Auspicious-Day-Brings-Prosperity.html">Why Buying Gold on This Auspicious Day Brings Prosperity
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Akshaya Tritiya, one of the most auspicious days in the Hindu calendar, will be celebrated on May 2, 2025.
+                                                    </p>
+                                                </div> <a
+                                                    href="Akshaya-Tritiya-2025-Why-Buying-Gold-on-This-Auspicious-Day-Brings-Prosperity.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="International-Womens-Day-Special-Jewellery-as-a-Symbol-of-Strength-and-Elegance.html"><img
+                                                    src="images/blog/blog-61.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="International-Womens-Day-Special-Jewellery-as-a-Symbol-of-Strength-and-Elegance.html">International Women’s Day Special: Jewellery as a Symbol of Strength and Elegance
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">International Women’s Day is a celebration of women’s strength,
+                                                        resilience, and achievements across the world.
+                                                    </p>
+                                                </div> <a
+                                                    href="International-Womens-Day-Special-Jewellery-as-a-Symbol-of-Strength-and-Elegance.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="How-to-Choose-the-Right-Jewellery-for-Your-Face-Shape.html"><img
+                                                    src="images/blog/blog-60.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="How-to-Choose-the-Right-Jewellery-for-Your-Face-Shape.html">How
+                                                        to Choose the Right Jewellery for Your Face
+                                                        Shape?
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Jewellery is more than just an
+                                                        accessory; it enhances your natural
+                                                        beauty and highlights your best features.
+                                                    </p>
+                                                </div> <a
+                                                    href="How-to-Choose-the-Right-Jewellery-for-Your-Face-Shape.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Holi-Special-How-to-Protect-Your-Jewellery-from-Colors-and-Chemicals.html"><img
+                                                    src="images/blog/blog-59.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Holi-Special-How-to-Protect-Your-Jewellery-from-Colors-and-Chemicals.html">Holi
+                                                        Special: How to Protect Your Jewellery from Colors and Chemicals
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Holi, the festival of colors, is a time
+                                                        for joy, togetherness, and vibrant celebrations. However,
+                                                    </p>
+                                                </div> <a
+                                                    href="Holi-Special-How-to-Protect-Your-Jewellery-from-Colors-and-Chemicals.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Gudi-Padwa-2025-The-Perfect-Auspicious-Moment-to-Buy-Gold.html"><img
+                                                    src="images/blog/blog-58.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Gudi-Padwa-2025-The-Perfect-Auspicious-Moment-to-Buy-Gold.html">Gudi
+                                                        Padwa 2025: The Perfect Auspicious Moment
+                                                        to Buy Gold!
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gudi Padwa, the traditional New Year of
+                                                        Maharashtra, is not just a
+                                                        festival but a celebration of prosperity, new beginnings, and
+                                                        cultural
+                                                        heritage.
+                                                    </p>
+                                                </div> <a
+                                                    href="Gudi-Padwa-2025-The-Perfect-Auspicious-Moment-to-Buy-Gold.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Mens-Jewellery-Beyond-the-Basics-of-Chains-&-Rings.html"><img
+                                                    src="images/blog/blog-57.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Mens-Jewellery-Beyond-the-Basics-of-Chains-&-Rings.html">Men’s
+                                                        Jewellery: Beyond the Basics of Chains &
+                                                        Rings
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">For centuries, men’s jewellery was
+                                                        limited to simple chains, rings, and
+                                                        watches.
+                                                    </p>
+                                                </div> <a href="Mens-Jewellery-Beyond-the-Basics-of-Chains-&-Rings.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-History-&-Evolution-of-Temple-Jewellery.html"><img
+                                                    src="images/blog/blog-56.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-History-&-Evolution-of-Temple-Jewellery.html">The
+                                                        History & Evolution of Temple Jewellery
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Temple jewellery holds a special place
+                                                        in the world of Indian jewellery. Known for its intricate
+                                                        craftsmanship...
+                                                    </p>
+                                                </div> <a href="The-History-&-Evolution-of-Temple-Jewellery.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="How-to-Identify-Pure-Gold-While-Buying-Jewellery.html"><img
+                                                    src="images/blog/blog-55.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="How-to-Identify-Pure-Gold-While-Buying-Jewellery.html">How
+                                                        to Identify Pure Gold While Buying Jewellery?
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold has been a symbol of wealth,
+                                                        prosperity, and tradition for centuries.
+                                                    </p>
+                                                </div> <a href="How-to-Identify-Pure-Gold-While-Buying-Jewellery.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Modern-vs-Traditional-Jewellery-Finding-the-Perfect-Balance.html"><img
+                                                    src="images/blog/blog-54.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Modern-vs-Traditional-Jewellery-Finding-the-Perfect-Balance.html">Modern
+                                                        vs. Traditional Jewellery: Finding the Perfect Balance
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Jewellery has been an essential part of
+                                                        human culture for centuries,
+                                                        symbolizing wealth, status, tradition, and personal style.
+                                                    </p>
+                                                </div> <a
+                                                    href="Modern-vs-Traditional-Jewellery-Finding-the-Perfect-Balance.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-Regal-Charm-of-Temple-Jewelry-A-Heritage-of-Elegance.html"><img
+                                                    src="images/blog/blog-53.jpeg" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Regal-Charm-of-Temple-Jewelry-A-Heritage-of-Elegance.html">The
+                                                        Regal Charm of Temple Jewelry: A Heritage of Elegance
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Temple jewelry is more than just an
+                                                        ornament—it's an embodiment of
+                                                        India's rich cultural and artistic legacy.
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Regal-Charm-of-Temple-Jewelry-A-Heritage-of-Elegance.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="The-Timeless-Elegance-of-Gold-Bangles-A-Treasure-from-Ambika-Jewellers.html"><img
+                                                    src="images/blog/blog-52.jpeg" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Timeless-Elegance-of-Gold-Bangles-A-Treasure-from-Ambika-Jewellers.html">The
+                                                        Timeless Elegance of Gold Bangles: A Treasure from Ambika
+                                                        Jewellers.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold bangles hold a special place in
+                                                        Indian tradition, symbolizing beauty, prosperity, and cultural
+                                                        heritage.
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Timeless-Elegance-of-Gold-Bangles-A-Treasure-from-Ambika-Jewellers.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Silver-Splendor-The-Elegance-of-Timeless-Silver-Bangles.html"><img
+                                                    src="images/blog/blog-51.jpeg" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Silver-Splendor-The-Elegance-of-Timeless-Silver-Bangles.html">The
+                                                        Importance of Buying Gold: Traditional Value and Modern
+                                                        Investment
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold has held a significant place in
+                                                        human history, symbolizing prosperity, wealth, and cultural
+                                                        values.
+                                                    </p>
+                                                </div> <a
+                                                    href="Silver-Splendor-The-Elegance-of-Timeless-Silver-Bangles.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Golden-Grace-The-Timeless-Appeal-of-Traditional-Jhumkas.html"><img
+                                                    src="images/blog/blog-50.jpeg" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Golden-Grace-The-Timeless-Appeal-of-Traditional-Jhumkas.html">
+                                                        Golden Grace: The Timeless Appeal of Traditional Jhumkas
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Jewellery has always been an integral
+                                                        part of Indian culture and
+                                                        tradition, holding a special place in the hearts of millions.
+                                                    </p>
+                                                </div> <a
+                                                    href="Golden-Grace-The-Timeless-Appeal-of-Traditional-Jhumkas.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Understanding-the-Difference-Between-22K-18K-and-14K-Gold.html"><img
+                                                    src="images/blog/blog-49.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Understanding-the-Difference-Between-22K-18K-and-14K-Gold.html">The
+                                                        Understanding the Difference Between 22K, 18K, and 14K Gold
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold is a timeless and treasured metal
+                                                        that has been used for jewellery, investments, and traditions
+                                                        for centuries.
+                                                    </p>
+                                                </div> <a
+                                                    href="Understanding-the-Difference-Between-22K-18K-and-14K-Gold.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="The-Importance-of -Buying-Gold-Traditional-Value-and-Modern Investment.html"><img
+                                                    src="images/blog/blog-48.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Importance-of -Buying-Gold-Traditional-Value-and-Modern Investment.html">The
+                                                        Importance of Buying Gold: Traditional Value and Modern
+                                                        Investment
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Gold has held a significant place in
+                                                        human history, symbolizing prosperity, wealth, and cultural
+                                                        values.
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Importance-of -Buying-Gold-Traditional-Value-and-Modern Investment.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Discover-the-Timeless-Beauty-of-Ambika-Jewellers-Nath.html"><img
+                                                    src="images/blog/blog-47.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Discover-the-Timeless-Beauty-of-Ambika-Jewellers-Nath.html">Discover
+                                                        the Timeless Beauty of Ambika Jewellers’ Nath.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">In the realm of Indian jewelry, the nath
+                                                        holds a special place as a
+                                                        symbol of grace, culture, and timeless beauty.
+                                                    </p>
+                                                </div> <a
+                                                    href="Discover-the-Timeless-Beauty-of-Ambika-Jewellers-Nath.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-Timeless-Charm-of-Ambika-Jewellers-Gold-Bangles.html"><img
+                                                    src="images/blog/blog-46.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Timeless-Charm-of-Ambika-Jewellers-Gold-Bangles.html">The
+                                                        Timeless Charm of Ambika Jewellers Gold
+                                                        Bangles
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Jewellery has always been a cornerstone
+                                                        of Indian culture, symbolizing
+                                                        tradition, prosperity, and elegance.
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Timeless-Charm-of-Ambika-Jewellers-Gold-Bangles.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-Best-jewellery-Gifts-for-Diwali.html"><img
+                                                    src="images/blog/blog-45.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Best-jewellery-Gifts-for-Diwali.html">The Best
+                                                        Jwellery Gifts for Diwali
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Diwali, the festival of lights, is a
+                                                        time of joy, celebration, and gifting. It’s an opportunity to
+                                                        show love, appreciation, and blessings for family and friends.
+                                                    </p>
+                                                </div> <a href="The-Best-jewellery-Gifts-for-Diwali.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Celebrate-Auspicious-Occasions-with-Ambika-Jewellers-Exquisite-Mangalsutra-Collection.html"><img
+                                                    src="images/blog/blog-44.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Celebrate-Auspicious-Occasions-with-Ambika-Jewellers-Exquisite-Mangalsutra-Collection.html">Celebrate
+                                                        Auspicious Occasions with Ambika Jewellers’ Exquisite
+                                                        Mangalsutra Collection.
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">In Indian culture, jewellery holds a
+                                                        significant place, symbolizing tradition, beauty, and
+                                                        spirituality. Among the various pieces that adorn a woman.
+                                                    </p>
+                                                </div> <a
+                                                    href="Celebrate-Auspicious-Occasions-with-Ambika-Jewellers-Exquisite-Mangalsutra-Collection.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Embrace-Tradition-with-a-Touch-of-Grandeur-Discover-the-Beauty-of-Ambika-Jewellers-Statement-Earrings.html"><img
+                                                    src="images/blog/blog-43.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Embrace-Tradition-with-a-Touch-of-Grandeur-Discover-the-Beauty-of-Ambika-Jewellers-Statement-Earrings.html">Embrace
+                                                        Tradition with a Touch of Grandeur: Discover the Beauty of
+                                                        Ambika Jewellers’ Statement Earrings
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Jewelry has always been more than mere
+                                                        adornment; it is a reflection of our heritage, culture, and
+                                                        personal style...
+                                                    </p>
+                                                </div> <a
+                                                    href="Embrace-Tradition-with-a-Touch-of-Grandeur-Discover-the-Beauty-of-Ambika-Jewellers-Statement-Earrings.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a
+                                                href="Discover-the-Charm-of-Ambika-Jewellers-Delicate-Diamond-Earrings.html"><img
+                                                    src="images/blog/blog-42.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Discover-the-Charm-of-Ambika-Jewellers-Delicate-Diamond-Earrings.html">Discover
+                                                        the Charm of Ambika Jewellers’ Delicate Diamond Earrings
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">When it comes to jewelry, elegance often
+                                                        lies in simplicity. For many, a piece that combines grace with
+                                                        subtlety makes...
+                                                    </p>
+                                                </div> <a
+                                                    href="Discover-the-Charm-of-Ambika-Jewellers-Delicate-Diamond-Earrings.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-Best -jewellery-Gifts-for-Diwali.html"><img
+                                                    src="images/blog/blog-41.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Best -jewellery-Gifts-for-Diwali.html">The Best
+                                                        Jwellery Gifts for Diwali
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Diwali, the festival of lights, is a
+                                                        time of joy, celebration, and gifting. It’s an opportunity to
+                                                        show love, appreciation, and blessings for family and friends.
+                                                    </p>
+                                                </div> <a href="The-Best -jewellery-Gifts-for-Diwali.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Celebrating-Karva-Chauth-with-Ambika-Jewellers.html"><img
+                                                    src="images/blog/blog-40.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Celebrating-Karva-Chauth-with-Ambika-Jewellers.html">Celebrating
+                                                        Karva Chauth with Ambika Jewellers
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Karva Chauth, one of the most
+                                                        significant festivals for married women in India, is a
+                                                        celebration of love, devotion, and commitment.
+                                                    </p>
+                                                </div> <a href="Celebrating-Karva-Chauth-with-Ambika-Jewellers.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="Top-Jewellery-Trends-to-Look-Out-for-This-Festive-Season.html"><img
+                                                    src="images/blog/blog-39.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="Top-Jewellery-Trends-to-Look-Out-for-This-Festive-Season.html">Top
+                                                        Jewellery Trends to Look Out for This Festive
+                                                        Season
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">As the festive season approaches,
+                                                        there’s a sparkle in the air, and it’s
+                                                        the perfect time to add that sparkle to your jewelry collection.
+                                                    </p>
+                                                </div> <a
+                                                    href="Top-Jewellery-Trends-to-Look-Out-for-This-Festive-Season.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 ">
+                                    <div class="single-blog sb-2 mb-30">
+                                        <div class="blog-img pos-rltv product-overlay">
+                                            <a href="The-Significance-of-Birthstone-Jewellery-for-September-Born.html"><img
+                                                    src="images/blog/blog-36.png" alt=""></a>
+                                        </div>
+                                        <div class="blog-content">
+                                            <div class="blog-title">
+                                                <h5 class="uppercase font-bold text-center"><a
+                                                        href="The-Significance-of-Birthstone-Jewellery-for-September-Born.html">The
+                                                        Significance of Birthstone Jewellery for September Born
+
+                                                    </a>
+                                                </h5>
+
+                                                <div class="blog-text">
+                                                    <p style="font-size: 15px;">Birthstone jewellery has always held a
+                                                        special place in the world of personal adornment, offering more
+                                                        than
+                                                        just beauty.
+                                                    </p>
+                                                </div> <a
+                                                    href="The-Significance-of-Birthstone-Jewellery-for-September-Born.html"
+                                                    class="read-more montserrat">Read
+                                                    More</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a
+                                            href="Ganesh-Chaturthi-Special-Choosing-the-Perfect-Jewellery-for-the-Festival.html"><img
+                                                src="images/blog/blog-35.jpeg" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Ganesh-Chaturthi-Special-Choosing-the-Perfect-Jewellery-for-the-Festival.html">Ganesh
+                                                    Chaturthi Special Choosing the Perfect Jewellery for the Festival
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Ganesh Chaturthi is one of the most vibrant
+                                                    and celebrated festivals in India, marked by devotion, joy, and
+                                                    elaborate rituals...
+                                                </p>
+                                            </div> <a
+                                                href="Ganesh-Chaturthi-Special-Choosing-the-Perfect-Jewellery-for-the-Festival.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Maintaining-Your-Jewellery-During-Monsoon.html"><img
+                                                src="images/blog/blog-33.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Maintaining-Your-Jewellery-During-Monsoon.html">Maintaining Your
+                                                    Jewellery During Monsoon
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> The monsoon season brings refreshing rains
+                                                    and a break from the summer
+                                                    heat, but it also brings increased humidity and moisture, which
+                                                    can..
+
+                                                </p>
+                                            </div> <a href="Maintaining-Your-Jewellery-During-Monsoon.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Classic-vs-Contemporary-Choosing-the-Right-Bridal-Jewellery"><img
+                                                src="images/blog/blog-34.jpeg" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Classic-vs-Contemporary-Choosing-the-Right-Bridal-Jewellery.html">Classic
+                                                    vs. Contemporary: Choosing the Right Bridal Jewellery
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">When it comes to bridal jewellery, the
+                                                    choice between classic and contemporary styles can be both exciting
+                                                    and daunting.
+                                                </p>
+                                            </div> <a href="Classic-vs-Contemporary-Choosing-the-Right-Bridal-Jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Raksha-Bandhan-Special-The-Perfect-Gift-for-Your-Sister.html"><img
+                                                src="images/blog/blog-32.jpeg" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Raksha-Bandhan-Special-The-Perfect-Gift-for-Your-Sister.html">Raksha
+                                                    Bandhan Special: The Perfect Gift for Your Sister
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Raksha Bandhan, a cherished festival
+                                                    celebrating the bond between brothers and sisters, is an occasion
+                                                    that calls for meaningful gifts.
+                                                </p>
+                                            </div> <a href="Raksha-Bandhan-Special-The-Perfect-Gift-for-Your-Sister.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Independence-Day-Jewellery-Trends.html"><img src="images/blog/blog-31.jpeg"
+                                                alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Independence-Day-Jewellery-Trends.html">Independence Day
+                                                    Jewellery Trends
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Independence Day in India is a celebration
+                                                    of freedom, unity, and patriotism. It's a day filled with pride, and
+                                                    for many, it’s also an opportunity to showcase.....
+                                                </p>
+                                            </div> <a href="Independence-Day-Jewellery-Trends.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="top-Jewellery-Picks-for-Navratri-and-Dussehra.html"><img
+                                                src="images/blog/blog-30.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="top-Jewellery-Picks-for-Navratri-and-Dussehra.html">Festive
+                                                    Ready: Top Jewellery Picks for Navratri and Dussehra
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> As Navratri and Dussehra approach, it’s
+                                                    time to celebrate with vibrant
+                                                    colors, music, dance, and of course, stunning jewellery.
+                                                </p>
+                                            </div> <a href="top-Jewellery-Picks-for-Navratri-and-Dussehra.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="row">
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="The-Art-of-Gifting-Jewellery.html"><img src="images/blog/blog-29.png"
+                                                alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="The-Art-of-Gifting-Jewellery.html">The Art of Gifting Jewellery:
+                                                    Making Special
+                                                    Occasions Memorable
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Gifting jewellery is a timeless way to
+                                                    celebrate special moments and
+                                                    create lasting memories.
+                                                </p>
+                                            </div> <a href="The-Art-of-Gifting-Jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Layering-Necklaces-A-Modern-Trend-with-Traditional-Roots.html"><img
+                                                src="images/blog/blog-28.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Layering-Necklaces-A-Modern-Trend-with-Traditional-Roots.html">Layering
+                                                    Necklaces: A Modern Trend with
+                                                    Traditional Roots
+
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Layering necklaces is a stylish trend that
+                                                    seamlessly blends
+                                                    contemporary fashion with traditional elegance.
+                                                </p>
+                                            </div> <a href="Layering-Necklaces-A-Modern-Trend-with-Traditional-Roots.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="The-Charm-of-Charm-Bracelets-Personalize-Your-Story.html"><img
+                                                src="images/blog/blog-27.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="The-Charm-of-Charm-Bracelets-Personalize-Your-Story.html">The Charm
+                                                    of Charm Bracelets: Personalize Your
+                                                    Story
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Charm bracelets have a timeless appeal,
+                                                    offering a unique way to tell
+                                                    personal stories through carefully selected charms.
+                                                </p>
+                                            </div> <a href="The-Charm-of-Charm-Bracelets-Personalize-Your-Story.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="The-Timeless-Elegance-of-Kundan-Jewellery.html"><img
+                                                src="images/blog/blog-26.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="The-Timeless-Elegance-of-Kundan-Jewellery.html">The Timeless
+                                                    Elegance of Kundan Jewellery
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Kundan jewellery, renowned for its
+                                                    exquisite craftsmanship and intricate designs, has been an integral
+                                                    part of Indian heritage for centuries.
+                                                </p>
+                                            </div> <a href="The-Timeless-Elegance-of-Kundan-Jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Elevate-Your-Elegance-with-Luxury-Gold-Jewellery-Sets.html"><img
+                                                src="images/blog/blog-25.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Elevate-Your-Elegance-with-Luxury-Gold-Jewellery-Sets.html">Elevate
+                                                    Your Elegance with Luxury Gold
+                                                    Jewellery Sets from Ambika Jewellers
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> At Ambika Jewellers, we believe that every
+                                                    piece of jewellery tells a
+                                                    story of timeless elegance and refined beauty.
+                                                </p>
+                                            </div> <a href="Elevate-Your-Elegance-with-Luxury-Gold-Jewellery-Sets.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Mangalsutra-Symbolizing-Sacred-Union-and-Tradition.html"><img
+                                                src="images/blog/blog-24.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Mangalsutra-Symbolizing-Sacred-Union-and-Tradition.html">Mangalsutra
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">In the rich tapestry of Indian culture, few
+                                                    symbols carry as much
+                                                    significance and importance as the mangalsutra.
+                                                </p>
+                                            </div> <a href="Mangalsutra-Symbolizing-Sacred-Union-and-Tradition.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Choosing-the-Perfect-Earrings-for-Your-Face-Shape.html"><img
+                                                src="images/blog/blog-23.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Choosing-the-Perfect-Earrings-for-Your-Face-Shape.html">Perfect
+                                                    earrings
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Earrings are more than just
+                                                    accessories;
+                                                    they're expressions of your personality and style.
+                                                </p>
+                                            </div> <a href="Choosing-the-Perfect-Earrings-for-Your-Face-Shape.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Celebrate-Mother's-Day-with-Ambika-Jewellers.html"><img
+                                                src="images/blog/blog-22.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Celebrate-Mother's-Day-with-Ambika-Jewellers.html">Mother's day
+                                                    special
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Mother's Day is a time to express
+                                                    gratitude, love, and appreciation for the incredible mothers in our
+                                                    lives.
+                                                </p>
+                                            </div> <a href="Celebrate-Mother's-Day-with-Ambika-Jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Akshaya-Trutiya-Special-Offer.html"><img src="images/blog/blog-21.png"
+                                                alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Akshaya-Trutiya-Special-Offer.html">Akshaya trutiya offer
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> This Akshaya Trutiya, celebrate the
+                                                    auspicious occasion of new
+                                                    beginnings and prosperity with Ambika Jewellers.
+                                                </p>
+                                            </div> <a href="Akshaya-Trutiya-Special-Offer.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Jewellery-Customization-at-Ambika-Jewellers.html"><img
+                                                src="images/blog/blog20.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Jewellery-Customization-at-Ambika-Jewellers.html">Customise
+                                                    jewellery
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> At Ambika Jewellers, we understand that
+                                                    every piece of jewellery tells a story – a story of love,
+                                                    celebration, and cherished moments.
+                                                </p>
+                                            </div> <a href="Jewellery-Customization-at-Ambika-Jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Anniversary-Gift-Ideas-from-Ambika-Jewellers.html"><img
+                                                src="images/blog/blog19.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Anniversary-Gift-Ideas-from-Ambika-Jewellers.html">Anniversary
+                                                    Gifts
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> Anniversaries are special milestones that
+                                                    deserve to be celebrated with
+                                                    heartfelt gestures and meaningful gifts.
+                                                </p>
+                                            </div> <a href="Anniversary-Gift-Ideas-from-Ambika-Jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Celebrate-Gudi-Padwa-with-Ambika-Jewellers.html"><img
+                                                src="images/blog/blog18.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Celebrate-Gudi-Padwa-with-Ambika-Jewellers.html">Gudhi padwa
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> As the auspicious occasion of Gudhi Padwa,
+                                                    the Marathi New Year, approaches, Ambika Jewellers invites you to
+                                                    embrace tradition and elegance with our exquisite collection of
+                                                    jewellery.
+                                                </p>
+                                            </div> <a href="Celebrate-Gudi-Padwa-with-Ambika-Jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Suvarna-Sanchay-Yojana.html"><img src="images/blog/blog17.svg" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Suvarna-Sanchay-Yojana.html">Invest in Your Future with Ambika
+                                                    Jewellers'
+                                                    Suvarna Sanchay Yojana
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">
+                                                    Ambika Jewellers, a trusted name in jewellery in Loni Kalbhor and
+                                                    Uruli
+                                                    Kanchan, introduces an enticing opportunity for smart investors -
+                                                    the
+                                                    Suvarna Sanchay Yojana.
+                                                </p>
+                                            </div> <a href="Suvarna-Sanchay-Yojana.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="celebrating-womens-day-with-ambika-jewellers.html"><img
+                                                src="images/blog/blog16.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="celebrating-womens-day-with-ambika-jewellers.html">Celebrating
+                                                    Womens's Day At
+                                                    Ambika Jewellers
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">
+                                                    As the world prepares to celebrate International Women's Day, Ambika
+                                                    Jewellers, nestled in the heart of Loni Kalbhor and Uruli Kanchan,
+                                                    extends a heartfelt invitation to all women to indulge in the
+                                                    celebration..
+                                                </p>
+                                            </div> <a href="celebrating-womens-day-with-ambika-jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="traditional-foot-jewellery.html"><img src="images/blog/blog15.png"
+                                                alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="traditional-foot-jewellery.html">Traditional Foot Jewellery
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> In the world of adornments, where jewelry
+                                                    has long been celebrated for
+                                                    its ability to enhance beauty and signify cultural identity,
+                                                    traditional
+                                                    foot jewelry holds a unique allure.
+                                                </p>
+                                            </div> <a href="traditional-foot-jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="maharashtrian-nath.html"><img src="images/blog/blog14.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="maharashtrian-nath.html">Maharashtrian Nath: A Symbol of
+                                                    Tradition and Elegance
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> In the rich tapestry of Maharashtrian
+                                                    culture, one finds the Maharashtrian Nath shining as a symbol of
+                                                    tradition, grace, and elegance. Rooted deeply in history..
+                                                </p>
+                                            </div> <a href="maharashtrian-nath.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="7-ways-to-style-light-weight-jewellery.html"><img
+                                                src="images/blog/blog13.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="7-ways-to-style-light-weight-jewellery.html">7 Ways To Style
+                                                    Light Weight Jewellery from
+                                                    Ambika Jewellers
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">
+                                                    As the festive season approaches, it's time to adorn yourself with
+                                                    the
+                                                    elegance and charm of light-weight jewellery from Ambika Jewellers.
+                                                </p>
+                                            </div> <a href="7-ways-to-style-light-weight-jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="Why-Invest-in-Gold-with-Ambika-Jewellers.html"><img
+                                                src="images/blog/blog12.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="Why-Invest-in-Gold-with-Ambika-Jewellers.html">Why Invest
+                                                    in
+                                                    Gold with Ambika Jewellers
+                                                </a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;"> As
+                                                    Ambika Jewellers, with over two decades of expertise in crafting
+                                                    fine jewelry and providing unparalleled service, we unravel the
+                                                    enduring allure of investing in gold.
+                                                </p>
+                                            </div> <a href="Why-Invest-in-Gold-with-Ambika-Jewellers.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="history-of-thushi.html"><img src="images/blog/blog11.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="history-of-thushi.html">Celebrating Maharashtrian Thushi
+                                                    Event
+                                                    at
+                                                    Ambika Jewellers</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">the
+                                                    Maharashtrian Thushi event holds a special place.This
+                                                    traditional
+                                                    event
+                                                    encapsulates the essence of Maharashtrian culture.
+                                                </p>
+                                            </div> <a href="history-of-thushi.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="maharashtrian-traditional-jewellery.html"><img
+                                                src="images/blog/traditional blog.png " alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a
+                                                    href="maharashtrian-traditional-jewellery.html">Maharashtrian
+                                                    Traditional Jewellery</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Maharashtra, known for its diverse
+                                                    culture
+                                                    and deep-rooted traditions, boasts a unique style when it comes
+                                                    to
+                                                    jewellery.
+                                                </p>
+                                            </div> <a href="maharashtrian-traditional-jewellery.html"
+                                                class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="vivah-mahotsav.html"><img src="images/blog/Vivah Mahotsav blog.png"
+                                                alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="vivah-mahotsav.html">Vivah
+                                                    Mahotsav</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">A Celebration of Love
+                                                    This year, Ambika Jewellers is proud to present the Vivah
+                                                    Mahotsav –
+                                                    a festival of love and commitment. <br>
+                                                </p>
+                                            </div> <a href="vivah-mahotsav.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-5.html"><img src="images/blog/blog-3.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-5.html">Ganesha</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Larger, more ornate statues fit for
+                                                    temple or home decor can be found among these murtis, as can
+                                                    smaller versions that are perfect for a tabletop or pendant
+                                                    display.
+                                            </div>
+                                        </div>
+                                        <a href="blog-5.html" class="read-more montserrat">Read
+                                            More</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-3.html"><img src="images/blog/blog-4.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-3.html">Diamond
+                                                    Set</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Diamond sets come in a wide range of
+                                                    designs to suit a variety of tastes and preferences. They can be
+                                                    traditional and timeless or more modern and avast-garde.</p>
+                                            </div> <a href="blog-3.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <div class="col-lg-4">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-4.html"><img src="images/blog/blog-5.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-4.html">Chain</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Individual expression and
+                                                    personalization are possible with golden chains, which can be
+                                                    worn as a stylish accessory on their own or as a foundation for
+                                                    pendants and charms. </p>
+                                            </div> <a href="blog-4.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-4 ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-6.html"><img src="images/blog/blog-8.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-6.html">Temple
+                                                    Har</a></h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Frequently worn during weddings and other
+                                                    festive occasions, these Temple Har are a popular choice among
+                                                    brides.
+                                                </p>
+                                            </div> <a href="blog-6.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4  ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-7.html"><img src="images/blog/blog-11.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-7.html">Silver
+                                                    Bracelet</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">In addition to their aesthetic value, silver
+                                                    bracelets are frequently chosen because of their accessibility to a
+                                                    broad spectrum of customers due to their low cost.
+                                                </p>
+                                            </div> <a href="blog-7.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4  ">
+                                <div class="single-blog sb-2 mb-30">
+                                    <div class="blog-img pos-rltv product-overlay">
+                                        <a href="blog-8.html"><img src="images/blog/blog-10.png" alt=""></a>
+                                    </div>
+                                    <div class="blog-content">
+                                        <div class="blog-title">
+                                            <h5 class="uppercase font-bold text-center"><a href="blog-8.html">Temple
+                                                    Ganthan</a>
+                                            </h5>
+
+                                            <div class="blog-text">
+                                                <p style="font-size: 15px;">Temple ganthans hold cultural and religious
+                                                    significance in Indian traditions. They are not only appreciated for
+                                                    their beauty but also for the craftsmanship of temple art.</p>
+                                            </div> <a href="blog-8.html" class="read-more montserrat">Read
+                                                More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--main-shop-product start-->
+        </div>
+    </div>
+    <!--blog main area are end-->
+
+      <!-- footer area start-->
+      <div class="footer-area ptb-50">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-4">
+                    <div class="single-footer contact-us">
+                        <div class="footer-title uppercase">
+                            <h5>Contact US</h5>
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="contact-icon"> <i class="zmdi zmdi-pin-drop"></i> </div>
+                                <div class="contact-text">
+                                    <p>Address: M.G Road , Uruli Kanchan <br> Loni Station , Loni Kalbhor</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon"> <i class="zmdi zmdi-email-open"></i> </div>
+                                <div class="contact-text">
+                                    <p><span>abkambikajewellers@gmail.com</span>
+
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="contact-icon"> <i class="zmdi zmdi-phone"></i> </div>
+                                <div class="contact-text">
+                                    <p>Uruli Kanchan: 9890165988 <br>
+                                        Loni Kalbhor : 9697988998</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-2 col-md-4">
+                    <div class="single-footer informaton-area">
+                        <div class="footer-title uppercase">
+                            <h5>Quick Links</h5>
+                        </div>
+                        <div class="informatoin">
+                            <ul>
+                                <li><a href="about-us">About Us</a></li>
+                                <li>
+                                    <ul>
+                                        <li><a href="gold">Gold</a></li>
+                                        <li><a href="silver">Silver</a></li>
+                                        <li><a href="diamond">Diamond</a></li>
+
+                                    </ul>
+                                </li>
+                                <li><a href="blog">Blog</a></li>
+                                <li><a href="contact-us">Contact</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 d-md-none d-block d-lg-block">
+                    <div class="single-footer instagrm-area">
+                        <div class="footer-title uppercase">
+                            <h5>InstaGram</h5>
+                        </div>
+                        <div class="instagrm">
+                            <ul>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/1.png" alt=""></a></li>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/2.png" alt=""></a></li>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/3.png" alt=""></a></li>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/4.png" alt=""></a></li>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/5.png" alt=""></a></li>
+                                <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                        target="_blank"><img src="images/gallery/6.png" alt=""></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-4 offset-xl-1">
+                    <div class="single-footer newslatter-area">
+                        <div class="newslatter">
+                            <form action="" method="post">
+
+                                <a href="/"> <img src="images/gallery/logo-2.png" alt="" 
+                                        ></a>
+
+                            </form>
+                            <div class="social-icon socile-icon-style-3 mt-40">
+                                <div class="footer-title uppercase">
+                                    <h5>Social Network</h5>
+                                </div>
+                                <ul>
+                                    <li><a href="https://www.facebook.com/abkambikajewellers?mibextid=ZbWKwL"
+                                            target="_blank"><i class="zmdi zmdi-facebook"></i></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><i class="zmdi zmdi-instagram"></i></a></li>
+                                    <li><a href="https://whatsapp.com/channel/0029VaCsZxc3rZZbqDK7xg36"
+                                            target="_blank"><i class="zmdi zmdi-whatsapp"></i></a></li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--footer area start-->
+
+    <!--footer bottom area start-->
+    <div class="footer-bottom global-table" style="background-color: #4f0250;" >
+        <div class="global-row">
+            <div class="global-cell">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <p class="copyrigth text-center">
+                                © 2023 <span class="text-capitalize" style="color: gold;"><a
+                                        href="https://abkambikajewellers.com"
+                                        target="_blank">Ambika
+                                        Jewellers</a></span>. Made
+                                by <i style="color: #f53400;" class="fa fa-heart"></i>
+
+                                <a href="https://praaviconsultants.com"
+                                    target="_blank">Praavi
+                                    Co.</a>
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--footer bottom area end-->
+
+    </div>
+    <!-- Body main wrapper end -->
+
+    <!-- Placed js at the end of the document so the pages load faster -->
+
+    <!-- jquery latest version -->
+    <script src="js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+    <!-- Bootstrap framework js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Slider js -->
+    <script src="js/slider/jquery.nivo.slider.pack.js"></script>
+    <script src="js/slider/nivo-active.js"></script>
+    <!-- counterUp-->
+    <script src="js/jquery.countdown.min.js"></script>
+    <!-- All js plugins included in this file. -->
+    <script src="js/plugins.js"></script>
+    <!-- Main js file that contents all jQuery plugins activation. -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

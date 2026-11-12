@@ -1,0 +1,490 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Ambika Jewellers </title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" type="image/x-icon" href="images/gallery/favicon.png">
+    <!-- Place favicon.png in the root directory -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- This core.css file contents all plugings css file. -->
+    <link rel="stylesheet" href="css/core.css">
+    <!-- Theme shortcodes/elements style -->
+    <link rel="stylesheet" href="css/shortcode/shortcodes.css">
+    <!-- Theme main style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Responsive css -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- User style -->
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/color/skin-default.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"   />
+
+    <!-- Modernizr JS -->
+    <script src="js/vendor/modernizr-3.11.2.min.js"></script>
+</head>
+
+<body>
+
+
+    <!-- Body main wrapper start -->
+    <div class="wrapper about-us">
+
+        <!-- Start of header area -->
+        <header class="header-area header-wrapper">
+            <div class="header-top-bar black-bg clearfix">
+                <div class="container">
+                    <marquee behavior="" direction=""
+                        style="font-style: italic;color: goldenrod;font-weight: 700;font-size: 20px;"><b>सुवर्ण
+                            सौंदर्याचे शिल्पकार
+                            Since 1998</b>
+                    </marquee>
+                </div>
+            </div>
+            <div id="sticky-header" class="header-middle-area" style="background-color: #4f0250;">
+                <div class="container">
+                    <div class="full-width-mega-dropdown">
+                        <div class="row">
+                            <div class="col-md-2">
+                                <div class="logo ptb-20"><a href="/">
+                                        <img src="images/gallery/logo-2.png" alt="main logo" width="150px"
+                                            height="90px"></a>
+                                </div>
+                            </div>
+                            <div class="col-lg-7 col-md-10 d-none d-md-block">
+                                <nav id="primary-menu">
+                                    <ul class="main-menu" style="margin-top: 15px;">
+                                        <li><a href="/" class="active" style="color: #fafafa;">HOME</a></li>
+
+                                        <li><a href="about-us" style="color: #fafafa;">ABOUT</a></li>
+                                        <li><a href="" style="color: #fafafa;">PRODUCT</a>
+                                            <ul class="dropdown">
+                                                <li><a href="gold">GOLD</a></li>
+                                                <li><a href="silver">SILVER</a></li>
+                                                <li><a href="diamond">DIAMOND</a></li>
+
+                                            </ul>
+                                        </li>
+
+
+                                        <li><a href="blog" style="color: #fafafa;">BLOG</a></li>
+                                        <li><a href="contact-us" style="color: #fafafa;">CONTACT</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="search-box global-table">
+                                    <div class="global-row">
+                                        <div class="global-cell">
+                                            <form action="#">
+                                                <div class="social-icon socile-icon-style-2">
+                                                    <ul style="margin-top: 15px;">
+                                                        <li><a href="https://www.facebook.com/abkambikajewellers?mibextid=ZbWKwL"
+                                                                target="_blank" title="facebook"><i
+                                                                    class="fab fa-facebook"
+                                                                    style="color: #fafafa;"></i></a> </li>
+
+                                                        <li> <a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                                                target="_blank" title="instagram"><i
+                                                                    class="fab fa-instagram"
+                                                                    style=" color: #fafafa;"></i></a></li>
+                                                        <li><a href=" https://whatsapp.com/channel/0029VaCsZxc3rZZbqDK7xg36 "
+                                                                target="_blank" title="whatsapp"><i
+                                                                    class="fab fa-whatsapp"
+                                                                    style=" color: #fafafa;"></i></a> </li>
+                                                    </ul>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- mobile-menu-area start -->
+                            <div class="mobile-menu-area">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <nav id="dropdown">
+                                                <ul>
+                                                    <li><a href="/">HOME</a></li>
+
+                                                    <li><a href="about-us">ABOUT</a></li>
+
+                                                    <li><a href="">PRODUCT</a>
+                                                        <ul>
+                                                            <li><a href="gold">GOLD</a></li>
+                                                            <li><a href="silver">SILVER</a></li>
+                                                            <li><a href="diamond">DIAMOND</a>
+                                                            </li>
+
+                                                        </ul>
+                                                    </li>
+
+                                                    <li><a href="blog">BLOG</a></li>
+                                                    <li><a href="contact-us">CONTACT</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--mobile menu area end-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+        <!-- End of header area -->
+
+        <!--breadcumb area start -->
+        <div class="breadcumb-area breadcumb-3 overlay pos-rltv">
+            <div class="bread-main">
+                <div class="bred-hading text-center">
+                    <h5>About Details</h5>
+                </div>
+                <ol class="breadcrumb">
+                    <li class="home"><a title="Go to Home Page" href="/">Home</a></li>
+                    <li class="active">About Us</li>
+                </ol>
+            </div>
+        </div>
+        <!--breadcumb area end -->
+
+        <!-- about-us-area start-->
+        <div class="about-us-area ptb-70">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center">
+                        <div class="heading-title heading-style pos-rltv mb-50 text-center">
+                            <h5 class="uppercase">About Us</h5>
+                        </div>
+                    </div>
+                    <div class="about-us-wrap row">
+                        <div class="col-lg-4">
+                            <div class="about-img" style="box-shadow: 10px 10px rgb(22, 23, 24);"><img
+                                    src="images/gallery/owner.jpg" alt="" width="300px" height="400px"></div>
+                        </div>
+                        <div class="col-lg-8" style="margin-top: 10px;">
+                            <div class="about-des">
+                                <p>It's impressive that Ambika Jewellers in Loni kalbhor and Uruli kanchan, Pune, has
+                                    thrived for over 20 years under the leadership of <b>founder Babasaheb Gaikwad</b>.
+                                    <br>Their extensive experience and expertise in gold, silver, and diamond jewelry
+                                    make them a notable establishment in the industry.
+                                </p>
+
+                                <p>We at Ambika Jewellers are passionate about creating classic jewellery that will last
+                                    for generations. Our mission was to craft magnificent objects that convey tales of
+                                    love, grace, and timeless beauty. Our discerning clientele, who recognize the value
+                                    of exceptional quality and unmatched artistry, has trusted us because of our
+                                    decades-long legacy of craftsmanship.
+
+                                </p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- about-us-area end-->
+        <a href="https://api.whatsapp.com/send?phone=+9697988998&amp;text=Hello, I am interested To Buy Jewelleries From Your Shop."
+            class="float" target="_blank">
+            <!-- <i class="fa- fa-whatsapp my-float"></i> -->
+            <i class="fa-brands fa-whatsapp" style="color: #fafafa;"></i>
+        </a>
+        <!--choose us area start-->
+        <div class="choose-us-area pb-70">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center">
+                        <div class="heading-title heading-style pos-rltv mb-50 text-center">
+                            <h5 class="uppercase">Why choose us</h5>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="single-choose text-center">
+                            <img src="images/gallery/caption-1.png" alt="" width="70px" height="70px">
+                            <div class="choose-title" style="margin-top: 10px;">
+                                <h5>Best Product</h5>
+                            </div>
+                            <div class="choose-des">
+                                <p>Our collection, which is painstakingly crafted to capture hearts and commemorate
+                                    life's special moments, is a monument to ageless beauty and artistry. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="single-choose text-center">
+                            <img src="images/gallery/caption-2.png" alt="" width="70px" height="70px">
+                            <div class="choose-title" style="margin-top: 10px;">
+                                <h5>Purity Guarantee</h5>
+                            </div>
+                            <div class="choose-des">
+                                <p>We take great pride in our everlasting dedication to purity and quality, making sure
+                                    that every jewelry item we provide is a shining example of perfection. Our purity
+                                    guarantee goes beyond simple assurances;
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="single-choose text-center">
+                            <img src="images/gallery/caption-3.png" alt="" width="70px" height="70px">
+                            <div class="choose-title" style="margin-top: 10px;">
+                                <h5>Lifetime Exchange</h5>
+                            </div>
+                            <div class="choose-des">
+                                <p>We acknowledge that your preferences and tastes, like your love and relationships,
+                                    may change with time. We distinguish ourselves in the jewellery industry by
+                                    providing a lifetime exchange policy.
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 d-md-none d-block d-lg-block">
+                        <div class="single-choose text-center">
+
+                            <img src="images/gallery/caption-4.png" alt="" width="70px" height="70px">
+
+                            <div class="choose-title" style="margin-top: 10px;">
+                                <h5>Gold Exchange</h5>
+                            </div>
+                            <div class="choose-des">
+                                <p>With our gold exchange program, you can easily exchange your worn-out or outdated
+                                    gold jewellery for a brand-new, exquisite item that better fits your needs and style
+                                    today.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--choose us area start-->
+
+        <!--better-area start-->
+
+        <div class="better-area pb-70">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="skill-content">
+                            <p>Ambika Jewellers is a well-known jewellery shop, distinguished in the industry for its
+                                remarkable qualities. Let's examine some distinctive qualities that set Ambika Jewellers
+                                apart: </p>
+                            <div class="powerfull-skills">
+                                <div class="single-prograss">
+                                    <div class="progess-heading"> Quality Materials <span>(100%)</span> </div>
+                                    <div class="progress">
+                                        <div class="progress-bar pr-blue wow fadeInLeft" style="width:100%"
+                                            data-wow-duration="2s" data-wow-delay="1s"> </div>
+                                    </div>
+                                </div>
+                                <div class="single-prograss">
+                                    <div class="progess-heading"> Customization Options<span>(100%)</span> </div>
+                                    <div class="progress">
+                                        <div class="progress-bar pr-green wow fadeInLeft" style="width:100%"
+                                            data-wow-duration="2s" data-wow-delay="1s"> </div>
+                                    </div>
+                                </div>
+                                <div class="single-prograss">
+                                    <div class="progess-heading pr-voilate"> Customer-Centric Approach
+                                        <span>(100%)</span> </div>
+                                    <div class="progress">
+                                        <div class="progress-bar pr-violate wow fadeInLeft" style="width:100%"
+                                            data-wow-duration="2s" data-wow-delay="1s"> </div>
+                                    </div>
+                                </div>
+                                <div class="single-prograss">
+                                    <div class="progess-heading"> Exquisite Craftsmanship <span>(100%)</span> </div>
+                                    <div class="progress">
+                                        <div class="progress-bar pr-ornage wow fadeInLeft" style="width:100%"
+                                            data-wow-duration="2s" data-wow-delay="1s"> </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p> Ambika Jewellers sets itself apart with its dedication to excellence, workmanship,
+                                ethical business methods, client satisfaction, and quality standards. Its reputation as
+                                a trustworthy and well-liked jewellery merchant in the market is a result of these
+                                qualities.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="skill-img">
+                            <img src="images/gallery/about-2.png" alt="">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+         <!-- footer area start-->
+         <div class="footer-area ptb-50">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="single-footer contact-us">
+                            <div class="footer-title uppercase">
+                                <h5>Contact US</h5>
+                            </div>
+                            <ul>
+                                <li>
+                                    <div class="contact-icon"> <i class="zmdi zmdi-pin-drop"></i> </div>
+                                    <div class="contact-text">
+                                        <p>Address: M.G Road , Uruli Kanchan <br> Loni Station , Loni Kalbhor</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="contact-icon"> <i class="zmdi zmdi-email-open"></i> </div>
+                                    <div class="contact-text">
+                                        <p><span>abkambikajewellers@gmail.com</span>
+
+                                        </p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="contact-icon"> <i class="zmdi zmdi-phone"></i> </div>
+                                    <div class="contact-text">
+                                        <p>Uruli Kanchan: 9890165988 <br>
+                                            Loni Kalbhor : 9697988998</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-md-4">
+                        <div class="single-footer informaton-area">
+                            <div class="footer-title uppercase">
+                                <h5>Quick Links</h5>
+                            </div>
+                            <div class="informatoin">
+                                <ul>
+                                    <li><a href="about-us">About Us</a></li>
+                                    <li>
+                                        <ul>
+                                            <li><a href="gold">Gold</a></li>
+                                            <li><a href="silver">Silver</a></li>
+                                            <li><a href="diamond">Diamond</a></li>
+
+                                        </ul>
+                                    </li>
+                                    <li><a href="blog">Blog</a></li>
+                                    <li><a href="contact-us">Contact</a></li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 d-md-none d-block d-lg-block">
+                        <div class="single-footer instagrm-area">
+                            <div class="footer-title uppercase">
+                                <h5>InstaGram</h5>
+                            </div>
+                            <div class="instagrm">
+                                <ul>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/1.png" alt=""></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/2.png" alt=""></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/3.png" alt=""></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/4.png" alt=""></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/5.png" alt=""></a></li>
+                                    <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                            target="_blank"><img src="images/gallery/6.png" alt=""></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4 offset-xl-1">
+                        <div class="single-footer newslatter-area">
+                            <div class="newslatter">
+                                <form action="" method="post">
+
+                                    <a href="/"> <img src="images/gallery/logo-2.png" alt="" 
+                                            ></a>
+
+                                </form>
+                                <div class="social-icon socile-icon-style-3 mt-40">
+                                    <div class="footer-title uppercase">
+                                        <h5>Social Network</h5>
+                                    </div>
+                                    <ul>
+                                        <li><a href="https://www.facebook.com/abkambikajewellers?mibextid=ZbWKwL"
+                                                target="_blank"><i class="zmdi zmdi-facebook"></i></a></li>
+                                        <li><a href="https://instagram.com/abkambikajewellers?igshid=MzRlODBiNWFlZA=="
+                                                target="_blank"><i class="zmdi zmdi-instagram"></i></a></li>
+                                        <li><a href="https://whatsapp.com/channel/0029VaCsZxc3rZZbqDK7xg36"
+                                                target="_blank"><i class="zmdi zmdi-whatsapp"></i></a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--footer area start-->
+
+        <!--footer bottom area start-->
+        <div class="footer-bottom global-table" style="background-color: #4f0250;" >
+            <div class="global-row">
+                <div class="global-cell">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <p class="copyrigth text-center">
+                                    © 2023 <span class="text-capitalize" style="color: gold;"><a
+                                            href="https://abkambikajewellers.com"
+                                            target="_blank">Ambika
+                                            Jewellers</a></span>. Made
+                                    by <i style="color: #f53400;" class="fa fa-heart"></i>
+
+                                    <a href="https://praaviconsultants.com"
+                                        target="_blank">Praavi
+                                        Co.</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--footer bottom area end-->
+
+    </div>
+
+
+    <script src="js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>
+    <!-- Bootstrap framework js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Slider js -->
+    <script src="js/slider/jquery.nivo.slider.pack.js"></script>
+    <script src="js/slider/nivo-active.js"></script>
+    <!-- counterUp-->
+    <script src="js/jquery.countdown.min.js"></script>
+    <!-- All js plugins included in this file. -->
+    <script src="js/plugins.js"></script>
+    <!-- Main js file that contents all jQuery plugins activation. -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
