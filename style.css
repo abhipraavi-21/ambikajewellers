@@ -533,8 +533,9 @@
     margin-left: 40px;
 }
 .title-tab-product-category li + li a:after {
-    content: url("images/icons/tab-style.png");
-    height: 100%;
+    content: "";
+    background: currentColor;
+    height: 1em;
     left: -19px;
     position: absolute;
     top: 2px;
@@ -659,6 +660,10 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+}
+.sb-2 .blog-title h5 {
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 .like-comments-date li a {
     color: #666;

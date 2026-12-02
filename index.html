@@ -25,6 +25,39 @@
     <!-- User style -->
     <link rel="stylesheet" href="css/custom.css">
     <style>
+        .home-jewellery-banner {
+            position: relative;
+        }
+
+        .home-jewellery-banner img {
+            height: auto;
+        }
+
+        .home-jewellery-banner-copy {
+            position: absolute;
+            top: 34%;
+            left: 8%;
+            width: 37%;
+            transform: translateY(-50%);
+            text-shadow: 0 2px 8px rgba(38, 0, 10, 0.85);
+        }
+
+        .home-jewellery-banner-copy h1 {
+            margin: 0;
+            color: #ffe3a6;
+            font-family: Georgia, serif;
+            font-size: clamp(20px, 5.2vw, 84px);
+            font-weight: 500;
+            line-height: 0.97;
+        }
+
+        .home-jewellery-banner-copy p {
+            margin: clamp(6px, 1.4vw, 22px) 0 0;
+            color: #fff4e3;
+            font-size: clamp(11px, 1.45vw, 24px);
+            line-height: 1.2;
+        }
+
         .vivah-video-grid {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -38,6 +71,13 @@
             aspect-ratio: 272 / 390;
             object-fit: cover;
             background: #000;
+        }
+
+        @media (max-width: 767px) {
+            .vivah-video-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
         }
     </style>
     <link rel="stylesheet" href="css/color/skin-default.css">
@@ -141,7 +181,7 @@
                                         <div class="col-lg-12">
                                             <nav id="dropdown">
                                                 <ul>
-                                                    <li><a href="" class="active">HOME</a></li>
+                                                    <li><a href="index.html" class="active">HOME</a></li>
 
                                                     <li><a href="about-us.html">ABOUT</a></li>
 
@@ -176,32 +216,15 @@
             <!-- <i class="fa- fa-whatsapp my-float"></i> -->
             <i class="fa-brands fa-whatsapp" style="color: #fafafa;"></i>
         </a>
-        <!--slider area start-->
-
-
-
-        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="images/slider/1.png" class="d-block w-100" alt="...">
-              </div>
-              <div class="carousel-item">
-                <img src="images/slider/2.png" class="d-block w-100" alt="...">
-              </div>
-              <div class="carousel-item">
-                <img src="images/slider/3.png" class="d-block w-100" alt="...">
-              </div>
+        <div class="home-jewellery-banner">
+            <img src="images/banner/homepage-jewellery.png" class="d-block w-100" width="1752" height="897"
+                fetchpriority="high" alt="Traditional gold necklaces and earrings displayed on burgundy velvet">
+            <div class="home-jewellery-banner-copy">
+                <h1>Ambika<br>Jewellers</h1>
+                <p>Wedding Jewellery Collection</p>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
-          </div>
-       
+        </div>
+
         <!--banner-area-are-start-->
         <div class="banner-area mt-30">
             <div class="container">
@@ -214,7 +237,7 @@
                                 </div>
                                 <div class="banner-content">
                                     <div class="heading-title big-title heading-style pos-rltv">
-                                        <h3 class=""><a href="#">Best Collection For Special Occasion</a></h3>
+                                        <h3 class=""><a href="gold.html">Best Collection For Special Occasion</a></h3>
                                     </div>
                                     <p>With our exquisite jewellery collection, you can up your style game and create
                                         memories for every special occasion At Ambika Jewellers.
@@ -228,7 +251,7 @@
                                 </div>
                                 <div class="banner-content left-type">
                                     <div class="heading-title big-title heading-style pos-rltv">
-                                        <h3 class=""><a href="#">Women's Fashion</a></h3>
+                                        <h3 class=""><a href="gold.html">Women's Fashion</a></h3>
                                     </div>
                                     <p>Discover how to showcase your individual style your look with our exquisite
                                         selection
@@ -248,7 +271,7 @@
                         </div>
                         <div class="banner-content-1 mt-25">
                             <div class="heading-title big-title">
-                                <h3 class=""><a href="#">Luxury Products</a></h3>
+                                <h3 class=""><a href="gold.html">Luxury Products</a></h3>
                             </div>
                             <p>Our creations are proof that true elegance has no boundaries, as we believe. Every piece
                                 in
@@ -1045,14 +1068,14 @@
                                 <div class="row">
                                     <div class="col-lg-6">
                                         <div class="blog-img pos-rltv product-overlay">
-                                            <a href="#"><img src="images/blog/blog-1.png" alt=""></a>
+                                            <a href="blog-1.html"><img src="images/blog/blog-1.png" alt=""></a>
 
                                         </div>
                                     </div>
                                     <div class="col-lg-6">
                                         <div class="blog-content blog-content-2">
                                             <div class="blog-title">
-                                                <h5 class="uppercase"><a href="#">Temple Bangles
+                                                <h5 class="uppercase"><a href="blog-1.html">Temple Bangles
                                                     </a></h5>
                                             </div>
 
@@ -1072,14 +1095,14 @@
                                 <div class="row">
                                     <div class="col-lg-6">
                                         <div class="blog-img pos-rltv product-overlay">
-                                            <a href="#"><img src="images/blog/blog-2.png" alt=""></a>
+                                            <a href="blog-2.html"><img src="images/blog/blog-2.png" alt=""></a>
 
                                         </div>
                                     </div>
                                     <div class="col-lg-6">
                                         <div class="blog-content blog-content-2">
                                             <div class="blog-title">
-                                                <h5 class="uppercase"><a href="#">Temple Set
+                                                <h5 class="uppercase"><a href="blog-2.html">Temple Set
                                                     </a></h5>
                                             </div>
 
@@ -1246,7 +1269,6 @@
 
 
     </div>
-    <script src="js/app.js"></script>
 
     <script src="js/vendor/jquery-3.6.0.min.js"></script>
     <script src="js/vendor/jquery-migrate-3.3.2.min.js"></script>

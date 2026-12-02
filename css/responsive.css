@@ -329,7 +329,7 @@ input.cart-plus-minus-box {
 
 /* small mobile :320px. */
 @media (max-width: 767px) {
-.container {width:300px}
+.container {width:100%; max-width:540px}
 .mobile-menu-area {
   display: block;
 } 
@@ -690,8 +690,6 @@ input.cart-plus-minus-box {
  
 /* Large Mobile :480px. */
 @media only screen and (min-width: 480px) and (max-width: 767px) {
-.container {width:450px}
-
 .slider-area .slider-img img {
   height: auto;
 }
@@ -727,3 +725,20 @@ input.cart-plus-minus-box {
 
 }
  
+
+@media (max-width: 991px) {
+  .discunt-featured-onsale-area .total-new-arrival,
+  .total-blog-2.row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .blog-title h5 {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-text {
+    overflow-wrap: anywhere;
+  }
+}
