@@ -79,6 +79,44 @@
                 gap: 12px;
             }
         }
+        #our-promises .heading-style::before,
+        #our-promises .heading-style::after {
+            left: calc(50% - 20px);
+        }
+
+        .collection-banner {
+            position: relative;
+            background: #1c120d;
+        }
+
+        .collection-banner-art {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .collection-banner .best-heading {
+            position: relative;
+        }
+
+        @media (max-width: 991px) {
+            .collection-banner {
+                padding-top: 0;
+            }
+
+            .collection-banner-art {
+                position: static;
+                display: block;
+                height: auto;
+            }
+
+            .collection-banner .best-heading {
+                padding-top: 24px;
+            }
+        }
+
     </style>
     <link rel="stylesheet" href="css/color/skin-default.css">
     <link rel="stylesheet" href="css/style2.css">
@@ -886,7 +924,9 @@
             <div class="container" >
                 <div class="row" >
                     <div class="col-lg-12" >
-                        <div class=" ptb-70" style="background:linear-gradient(rgba(20, 4, 30, 0.28), rgba(20, 4, 30, 0.28)), url(images/banner/banner-fashion-03.png) center / cover no-repeat;">
+                        <div id="best-product-collection" class="collection-banner ptb-70">
+                            <img class="collection-banner-art" src="images/banner/temple-jewellery-collection.jpg"
+                                width="2172" height="724" alt="" loading="lazy">
                             <div class="best-heading text-center">
                                 <h3>Best Product Collection</h3>
                                 <div class="best-text">
@@ -1003,14 +1043,14 @@
             </div>
         </div>
         <!--testimonial-area-end-->
-        <div class="new-arrival-area pt-70">
+        <div id="our-promises" class="new-arrival-area pt-70">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-12 text-center">
                         <div class="heading-title heading-style pos-rltv mb-50 text-center">
                             <h5 class="uppercase">Our Promises</h5>
                         </div>
-                        <div class="row">
+                        <div class="row justify-content-center">
                             <div class="col-lg-2 col-md-6">
                                 <div class="single-service shadow-box text-center" style="height: 200px;">
                                     <img src="images/gallery/promise-1.png" alt="" height="55px" width="55px">
